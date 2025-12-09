@@ -1,0 +1,14 @@
+<package format="3">
+  <name>navyslam_turtlebot3</name>
+  <version>0.1.0</version>
+  <description>Fusion de navegacion y mapeo simultaneo</description>
+  <maintainer email="fgonzalez19@alumnos.utalca.cl">Felipe</maintainer>
+  <license>BSD-3-Clause</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>nav2_bringup</exec_depend>
+  <exec_depend>slam_toolbox</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>turtlebot3_bringup</exec_depend>
+</package>
